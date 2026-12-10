@@ -315,17 +315,17 @@ public class Main {
 
         for (int i = 1; i <= n; i++) {
 
-            // Left side stars
+            
             for (int j = 1; j <= i; j++) {
                 System.out.print("*");
             }
 
-            // Spaces
+           
             for (int j = 1; j <= (n - i) * 2; j++) {
                 System.out.print(" ");
             }
 
-            // Right side stars
+            
             for (int j = 1; j <= i; j++) {
                 System.out.print("*");
             }
