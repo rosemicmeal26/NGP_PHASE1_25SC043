@@ -20,9 +20,7 @@ class Main{
     }
 }
 
-
 2.PRIME NUMBER.
-
 import java.util.*;
 class main
 {
