@@ -67,4 +67,243 @@ public class Main {
         }
     }
 }
+3.prime number in given range(TCS)
+import java.util.*;
+class main
+{
+ 
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int m=obj.nextInt();
+    for(int i=n;i<=m;i++){
+        int count =0;
+        for(int j=2;j<=i/2;j++){
+        if(i%j == 0)
+        count++;
+    }
+    if(count==0){
+        if(i==1){
+            System.out.print(" ");
+        }
+        else{
+            System.out.print(i+" ");
+        }
+    }
+    }
+   }
+ }
+4.Perfect Number
+import java.util.*;
+class main
+{
+ 
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int c=0;
+    for(int i=1;i<=n/2;i++){
+        if(n%i==0)
+        c=c+i;
+    }
+    if(n==c)
+    System.out.println("Perfect Number");
+    else
+    System.out.println("Not a Perfect Number");
+   }
+ }
+5.Strong Number
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   int n = sc.nextInt();
+   int m =n;
+   int c = 0;
+   while(m!=0){
+       int x = m%10;
+       int y=1;
+       for(int i =1;i<=x;i++){
+           y=y*i;
+       }
+       c+=y;
+       m/=10;
+   }
+   if(n==c){
+       System.out.print("Strong Number");
+   }
+   else
+   System.out.print("Not strong");
+}  
+}
+
+6.PALINDROME NUMBER
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   int n = sc.nextInt();
+   int m =n;
+   int c=0;
+   while(m!=0){
+       int x = m%10;
+       c=c*10 + x;
+       m/=10;
+   }
+   if(n==c){
+       System.out.print("Palindrome");
+   }
+   else
+   System.out.print("Not Palindrome");
+}  
+}
+7.ARM Strong Number
+import java.util.*;
+class main
+{
+ 
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int c=0;
+    int temp =n,sum=0,d;
+    while(n!=0)
+    {
+        n=n/10;
+        c++;
+    }
+    n=temp;
+    while(n!=0)
+    {
+        d=n%10;
+        sum=sum+(int)Math.pow(d,c);
+        n=n/10;
+    }
+    if(sum==temp)
+    System.out.print("Armstrong Number");
+    else
+    System.out.print("Not an Armstrong Number");
+   }
+ }
+8.Pattern Printing
+import java.util.*;
+class main
+{
+ 
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int col,row;
+    for(row=0;row<n;row++,System.out.println())
+    {
+    for(col=0;col<n-row-1;col++)
+    System.out.print(" ");
+    for(col=0;col<n;col++)
+    System.out.print("*");
+    }
+   }
+ }
+9.Pattern Printing in Reverse order
+import java.util.*;
+class main
+{
+ 
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int col,row;
+    for(row=0;row<n;row++,System.out.println())
+    {
+    for(col=0;col<row;col++)
+    System.out.print(" ");
+    for(col=0;col<n;col++)
+    System.out.print("*");
+    }
+   }
+ }
+10.Pattern printing with space in reverse order
+import java.util.*;
+class main
+{
+ 
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int col,row;
+    for(row=0;row<n;row++,System.out.println())
+    {
+    for(col=0;col<n-row;col++)
+    System.out.print("*");
+    for(col=0;col<n;col++)
+    System.out.print(" ");
+    for(col=0;col<n-row;col++)
+    System.out.print("*");
+    }
+   }
+ }
+11.pattern printing with space in order
+import java.util.*;
+class main
+{
+ 
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int col,row;
+    for(row=0;row<n;row++,System.out.println())
+    {
+    for(col=0;col<=row;col++)
+    System.out.print("*");
+    for(col=0;col<n-row-1;col++)
+    System.out.print(" ");
+    for(col=0;col<=row;col++)
+    System.out.print("*");
+    }
+   }
+ }
+12.pattern printing and reverse order in same format
+import java.util.*;
+class main
+{
+ 
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int col,row;
+    for(row=0;row<n;row++,System.out.println()){
+       for(col=0;col<=row;col++)
+       System.out.print("*");
+    }
+       for(row=0;row<n;row++,System.out.println()){
+           for(col=0;col<n-row-1;col++)
+           System.out.print("*");
+   }
+ }
+}
+
+13.
+import java.util.*;
+class main
+{
+ 
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int count =0;
+    if(n <=1)
+    return;
+    for(int i=2;i<=n/2;i++){
+        if(n%i == 0)
+        count++;
+        break;
+    }
+    if(n==0)
+    System.out.println("Prime Number");
+    else
+    System.out.println("Not Prime Number");
+   }
+}
+
 
