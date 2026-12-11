@@ -1,0 +1,53 @@
+1.SQUARE BOX.
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        
+        int n = sc.nextInt();
+
+        for (int i = 1; i <= n * n; i++) {
+            if (i <= n || i > n * (n - 1) ||
+                i % n == 1 || i % n == 0) {
+                System.out.print("* ");
+            } else {
+                System.out.print("  ");
+            }
+
+            if (i % n == 0) {
+                System.out.println();
+            }
+        }
+
+        sc.close();
+    }
+}
+
+2. X pattern.
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+      
+        int n = sc.nextInt();
+
+        for (int i = 0; i < n * n; i++) {
+            if (i / n == i % n ||
+                i / n + i % n == n - 1) {
+                System.out.print("* ");
+            } else {
+                System.out.print("  ");
+            }
+
+            if ((i + 1) % n == 0) {
+                System.out.println();
+            }
+        }
+
+        
+    }
+}
