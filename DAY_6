@@ -1,20 +1,155 @@
-1.MISSING NUMBER.
-import java.util.*;
+1.MISSING NUMBER IN AN SEQUENCE NUMBER ARRAY
+import java.util.Scanner;
 public class Main
 {
-	public static void main(String[] args) {
-	    Scanner sc=new Scanner(System.in);
-	    
-	    int n=sc.nextInt();
-	    int arr[]=new int[n];
-	    int sum=0,i;
-	    for( i=0;i<n-1;i++)
-	    {arr[i]=sc.nextInt();
-	    sum+=arr[i];
-	    }
-	    int ans=n*(n+1)/2;
-		System.out.print("Missing Number :"+(ans-sum));
-	}
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   int n=sc.nextInt();
+   int arr[]=new int[n];
+   int sum=0;
+   for(int i=0;i<n-1;i++){
+       arr[i]=sc.nextInt();
+       sum=sum+arr[i];
+   }
+   int s = (n*(n+1))/2;
+   
+System.out.println(s-sum);
+
+}
 }
 
+2.SINGLE NUMBER
+import java.util.Scanner;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   int n=sc.nextInt();
+   int arr[]=new int[n];
+   int ans=0;
+   for (int i=0;i<n;i++){
+         arr[i]= sc.nextInt();
+          ans=ans^arr[i];
+   }  
+   System.out.print(ans);
+}
+}
 
+3.2D ARRAY
+import java.util.Scanner;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   int n=sc.nextInt();
+   int m=sc.nextInt();
+   int arr[][]=new int[n][m];
+     for (int i=0;i<n;i++,System.out.println()){
+         for(int j=0;j<m;j++)
+         arr[i][j]=sc.nextInt();
+   }  
+   
+   for (int i=0;i<n;i++,System.out.println()){
+         for(int j=0;j<m;j++)
+         System.out.print(arr[i][j]+" ");
+   }  
+ 
+}
+}
+
+4.DIAGONAL ELEMENTS IN 2D ARRAY
+import java.util.Scanner;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   int n=sc.nextInt();
+   int arr[][]=new int[n][n];
+     for (int i=0;i<n;i++,System.out.println()){
+         for(int j=0;j<n;j++)
+         arr[i][j]=sc.nextInt();
+   }  
+   
+   for (int i=0;i<n;i++){
+         System.out.print(arr[i][i]+" ");
+   }  
+   System.out.println();
+   for (int i=0;i<n;i++){
+         System.out.print(arr[i][n-i-1]+" ");
+   }
+ 
+}
+}
+
+5.REVERSING 2D  ARRAY
+import java.util.Scanner;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   int n=sc.nextInt();
+   int m=sc.nextInt();
+   int arr[][]=new int[n][m];
+     for (int i=0;i<n;i++,System.out.println()){
+         for(int j=0;j<m;j++)
+         arr[i][j]=sc.nextInt();
+   }  
+   
+    for (int i=0;i<m;i++,System.out.println()){
+         for(int j=0;j<n;j++)
+         System.out.print(arr[j][i]+" ");
+   }  
+ 
+ 
+}
+}
+
+6.LEFT ROTATION
+import java.util.Scanner;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   int n=sc.nextInt();
+   int arr[]=new int[n];
+   for(int i=0;i<n;i++){
+       arr[i]=sc.nextInt();
+   }
+  int m=sc.nextInt();
+  for(int i=0;i<m;i++){
+      int temp=arr[0];
+      for(int j=0;j<n-1;j++){
+          arr[j]=arr[j+1];
+      }
+      arr[n-1]=temp;
+  }
+  for(int i=0;i<n;i++){
+      System.out.print(arr[i]+" ");
+  }
+}
+}
+
+7.RIGHT ROTATION
+import java.util.Scanner;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   int n=sc.nextInt();
+   int arr[]=new int[n];
+   for(int i=0;i<n;i++){
+       arr[i]=sc.nextInt();
+   }
+  int m=sc.nextInt();
+  for(int i=0;i<m;i++){
+      int temp=arr[n-1];
+      for(int j=n-1;j>0;j--){
+          arr[j]=arr[j-1];
+      }
+      arr[0]=temp;
+  }
+  for(int i=0;i<n;i++){
+      System.out.print(arr[i]+" ");
+  }
+}
+}
