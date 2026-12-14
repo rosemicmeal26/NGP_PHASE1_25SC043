@@ -1,141 +1,208 @@
-1.TO COUNT CHARACTERS IN STRING.
+1.STRING BASIC
 import java.util.*;
-class Main {
-    public static void main(String[] args) {
-        Scanner sc=new Scanner(System.in);
-        String s=sc.nextLine();
-        int c=0;
-        for(char ch:s.toCharArray())
-        c++;
-        
-        
-        System.out.println(c);
-    }
-}
-
-2.TO COUNT CHARACTERS IN STRING WITHOUT SPACE.
-import java.util.*;
-class Main {
-    public static void main(String[] args) {
-        Scanner sc=new Scanner(System.in);
-        String s=sc.nextLine();
-        int c=0;
-        for(char ch:s.toCharArray()){
-            if(ch==' ')
-            c++;    
-        }
-        
-        
-        
-        System.out.println("No of words:"+(c+1));
-    }
-}
-3.USING TRIM().
-import java.util.*;
-class Main {
-    public static void main(String[] args) {
-        Scanner sc=new Scanner(System.in);
-        String s=sc.nextLine().trim();
-        int c=0;
-        for(char ch:s.toCharArray()){
-            if(ch==' ')
-            c++;    
-        }
-        
-        
-        
-        System.out.println("No of words:"+(c+1));
-    }
-}
-
-4.FIND VOWELS USING UPPERCASE.
-import java.util.*;
-class Main {
-    public static void main(String[] args) {
-        Scanner sc=new Scanner(System.in);
-        String s=sc.nextLine().toUpperCase();
-        int c=0;
-        for(char ch:s.toCharArray()){
-            if(ch=='A'||ch=='E' ||ch=='I' ||ch=='O'||ch=='U')
-            c++;    
-        }
-         System.out.print("Vowels count :"+c);
-    }
-}
-
-
-5.To Convert into lowercase
-import java.util.*;
-class main
+public class Main
 {
 public static void main(String[] args) {
-    Scanner sc = new Scanner(System.in);
-    String s=sc.nextLine();
-    for (char ch:s.toCharArray()){
-        ch=(char)(ch+32);
-        System.out.print(ch);
-    }
-  }
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine();
+System.out.println(s);
+
 }
-6.To Convert Uppercase into Lowercase with special characters
+}
+
+2.LENGTH OF A STRING
 import java.util.*;
-class main
+public class Main
 {
 public static void main(String[] args) {
-    Scanner sc = new Scanner(System.in);
-    String s=sc.nextLine();
-    for (char ch:s.toCharArray()){
-    if(ch>='A'&&ch<='Z')
-    ch=(char)(ch+32);
-    else if(ch>='a'&&ch<='z')
-    ch=(char)(ch-32);
-    System.out.print(ch);
-    }
-  }
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine();
+   int c=0;
+   for(char ch : s.toCharArray())
+   c++;
+System.out.println(c);
+
+}
 }
 
-7.REVERSE A STRING.
+3.NO OF WORDS IN A SENTENCE
 import java.util.*;
-class Main
+public class Main
 {
-    public static void main (String[] args){
-        Scanner sc=new Scanner(System.in);
-        String s=sc.nextLine();
-        String rev="";
-        for(char ch:s.toCharArray()){
-            rev=ch+rev;
-            
-        }
-        System.out.println(rev);
-        
-        
-        
-                
-              
-    }
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine().trim();
+   int c=0;
+   for(char ch : s.toCharArray()){
+       if(ch == ' ')
+       c++;
+   }
+System.out.println(c+1);
+
+}
 }
 
-8.UNIQUE CHARACTERS.
+4.NO OF VOWELS
 import java.util.*;
-class Main
+public class Main
 {
-    public static void main (String[] args){
-        Scanner sc=new Scanner(System.in);
-        String s=sc.nextLine();
-        int arr[]=new int[256];
-        
-        for(char ch:s.toCharArray()){
-            arr[ch]++;
-            
-            
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine().trim();
+   int c=0;
+   s = s.toLowerCase();
+   for(char ch : s.toCharArray()){
+       if(ch == 'a' || ch=='e' || ch=='i' || ch=='o' || ch=='u')
+       c++;
+   }
+System.out.println(c);
+
+}
+}
+
+5.CONVERTING UPPER TO LOWER
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine().trim();
+   for(char ch : s.toCharArray()){
+   ch=(char)(ch+32);
+System.out.print(ch);
+   }
+}
+}
+
+6.TOGGLE A STRING
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine().trim();
+   for(char ch : s.toCharArray()){
+   if(ch>='A'&&ch<='Z')
+   ch=(char)(ch+32);
+   else if(ch>='a'&&ch<='z')
+   ch=(char)(ch-32);
+System.out.print(ch);
+   }
+}
+}
+
+7.REVERSE STRING
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine();
+   String rev="";
+   for(char ch : s.toCharArray()){
+        rev=ch+rev;
+   }
+   System.out.println(rev);
+}
+}
+
+8.UNIQUE ELEMENTS
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine();
+ 
+   int arr[]=new int [256];
+   for(char ch : s.toCharArray()){
+       arr[ch]++;
+   }
+   for(int i=0;i<256;i++){
+   if(arr[i]==1)
+   System.out.print((char)(i)+" ");
+   }
+}
+
+9.ELEMENTS WITH THEIR FREGUENCY
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine();
+ 
+   int arr[]=new int [256];
+   for(char ch : s.toCharArray()){
+       arr[ch]++;
+   }
+   for(int i=0;i<256;i++){
+        if(arr[i]>=1){
+   System.out.print((char)(i));
+   System.out.print(arr[i]);
         }
-        for(int i=0;i<256;i++)
-        {
-            if(arr[i]==1)
-                
-             
-        System.out.print((char)(i));
-        }  
-        
-     }
+   }
+}
+}
+
+10.PALINDROME CHECKER
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc= new Scanner(System.in);
+   String s=sc.nextLine();
+   String rev="";
+   for(char ch : s.toCharArray()){
+        rev=ch+rev;
+   }
+   if(s.equals(rev))
+   System.out.print("palindrome");
+   else
+   System.out.print("not palindrome");
+}
+}
+
+11.STRING BUILDER APPENDING
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System .in);
+   String s1 = sc.nextLine();
+   String s2 = sc.nextLine();
+   StringBuilder sb = new StringBuilder(s1);
+   sb.append(s2);
+System.out.println(sb);
+}
+}
+
+12.STRING BUILDER DELETING
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System .in);
+   String s1 = sc.nextLine();
+   int a=sc.nextInt();
+   int b=sc.nextInt();
+   StringBuilder sb = new StringBuilder(s1);
+   sb.delete(a,b);
+System.out.println(sb);
+}
+}
+
+13.DELETING AT SPECIFIC POSITION
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System .in);
+   String s1 = sc.nextLine();
+   int a=sc.nextInt();
+ 
+   StringBuilder sb = new StringBuilder(s1);
+   sb.deleteCharAt(a);
+System.out.println(sb);
+}
 }
