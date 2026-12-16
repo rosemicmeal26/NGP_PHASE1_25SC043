@@ -1,0 +1,52 @@
+1.CONSTRUCTOR
+public class Main
+{
+    Main(){
+        System.out.println("freaky");
+    }
+public static void main(String[] args) {
+   Main m = new Main();
+System.out.println("Hello World");
+}
+}
+
+2.PARAMETERISED CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    Main(int rollno ,String name){
+        this.rollno=rollno;
+        this.name=name;
+        System.out.println(name+ "  "+ rollno);
+    }
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int rollno=sc.nextInt();
+   String name =sc.nextLine();
+   Main m = new Main(rollno,name);
+}
+}
+
+3.AREA OF RECTANGLE USING CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int l,b;
+    Main(int l,int b){
+        this.l=l;
+        this.b=b;
+    }
+    int display(){
+       return l*b;
+    }
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int l=sc.nextInt();
+      int b=sc.nextInt();
+   Main m = new Main(l,b);
+   
+   System.out.print(m.display());
+}
+}
