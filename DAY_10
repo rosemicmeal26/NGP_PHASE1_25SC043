@@ -1,0 +1,109 @@
+1.SINGLE INHERITANCE
+class father{
+    void fath(){
+        System.out.println("appa");
+    }
+}
+class son extends father{
+    void so(){
+        System.out.println("son");
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+son ob=new son();
+ob.fath();
+ob.so();
+}
+}
+
+2.MULTILEVEL INHERITANCE
+class grandfather{
+    void grandfath(){
+        System.out.println("thatha");
+    }
+}
+class father extends grandfather{
+    void fath(){
+        System.out.println("appa");
+    }
+}
+class son extends father{
+    void so(){
+        System.out.println("son");
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+son ob=new son();
+ob.grandfath();
+ob.fath();
+ob.so();
+}
+}
+
+3.HIERARCHIAL INHERITANCE
+class father{
+    void fath(){
+        System.out.println("appa");
+    }
+}
+class daughter extends father{
+    void daught(){
+        System.out.println("ponnu");
+    }
+}
+class son extends father{
+    void so(){
+        System.out.println("son");
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+son ob=new son();
+ob.fath();
+ob.so();
+daughter obj=new daughter();
+obj.fath();
+obj.daught();
+}
+}
+
+4.HYBRID INHERITANCE
+class father{
+    void fath(){
+        System.out.println("appa");
+    }
+}
+class daughter extends father{
+    void daught(){
+        System.out.println("ponnu");
+    }
+}
+
+
+class son extends daughter{
+    void so(){
+        System.out.println("son");
+    }
+}
+class d1 extends daughter{
+    void da1(){
+        System.out.println("ponnu 2");
+    }
+}
+   
+public class Main
+{
+public static void main(String[] args) {
+son ob=new son();
+ob.fath();
+ob.so();
+ob.daught();
+d1 obj=new d1();
+obj.fath();
+obj.daught();
+obj.da1();
