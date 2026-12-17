@@ -107,3 +107,166 @@ d1 obj=new d1();
 obj.fath();
 obj.daught();
 obj.da1();
+}
+}
+
+5.FINAL CLASS
+final class father{
+    void fath(){
+        System.out.println("appa");
+    }
+}
+class daughter extends father{
+    void daught(){
+        System.out.println("ponnu");
+    }
+}
+class son extends father{
+    void so(){
+        System.out.println("son");
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+son ob=new son();
+ob.fath();
+ob.so();
+daughter obj=new daughter();
+obj.fath();
+obj.daught();
+}
+}
+
+error: cannot inherit from final father
+class daughter extends father{
+                       ^
+Main.java:11: error: cannot inherit from final father
+class son extends father{
+
+6.FINAL VARIABLE
+public class Main
+{
+public static void main(String[] args) {
+final int a=0;
+a=6;
+}
+}
+
+Main.java:6: error: cannot assign a value to final variable a
+a=6;
+
+7.FINAL METHOD
+class Parent {
+    public final void display() {
+        System.out.println("This is a final method.");
+    }
+}
+
+class Child extends Parent {
+
+    @Override
+    public void display() {
+        System.out.println("Trying to override.");
+    }
+
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Child obj = new Child();
+        obj.display();
+    }
+}
+
+Main.java:10: error: display() in Child cannot override display() in Parent
+    public void display() {
+                ^
+  overridden method is final
+1 error
+
+8.BANK ACCOUNT MANAGER
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
+
+9.SUPER KEYWORD
+
+class a{
+    int x=10;
+    a(){
+        System.out.println("A");
+    }
+    void display(){
+        System.out.println("display a");
+    }
+}
+class b extends a{
+    int x=30;
+   
+    b(){
+        super();
+        System.out.println("B "+super.x);
+    }
+    void display(){
+        super.display();
+        System.out.println("display b");
+    }
+   
+   
+}
+public class Main
+{
+public static void main(String[] args) {
+       b obj=new b();
+       obj.display();
+}
+}
