@@ -40,3 +40,24 @@ public static void main(String[] args) {
    m.add(a,b,c);
 }
 }
+3.
+import java.util.*;
+public class Main
+{
+    void add(int a,float b){
+        System.out.println(a+b);
+    }
+    void add(float b,int a){
+        System.out.print(a+b);
+    }
+   
+public static void main(String[] args) {
+   Scanner sc =new Scanner(System.in);
+   int a=sc.nextInt();
+   float b=sc.nextFloat();
+   
+   Main m=new Main();
+   m.add(a,b);
+   m.add(b,a);
+}
+}
