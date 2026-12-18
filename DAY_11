@@ -19,3 +19,24 @@ public static void main(String[] args) {
    m.add(a,b,c);
 }
 }
+2.
+import java.util.*;
+public class Main
+{
+    void add(int a,float b){
+        System.out.println(a+b);
+    }
+    void add(int a,float b,char c){
+        System.out.print(a+b+""+c);
+    }
+   
+public static void main(String[] args) {
+   Scanner sc =new Scanner(System.in);
+   int a=sc.nextInt();
+   float b=sc.nextFloat();
+   char c=sc.next().charAt(0);
+   Main m=new Main();
+   m.add(a,b);
+   m.add(a,b,c);
+}
+}
