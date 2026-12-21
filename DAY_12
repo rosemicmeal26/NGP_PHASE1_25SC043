@@ -198,5 +198,29 @@ System.out.println("Adding at specific index:"+l);
           System.out.println("Checking Empty:"+l.isEmpty());
 }
 }
+A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
 
+80
+90
+75
+60
+85
+
+
+Expected Output
+Student Marks:
+
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
 
