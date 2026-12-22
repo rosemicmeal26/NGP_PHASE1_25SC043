@@ -186,9 +186,13 @@ class Main{
         //9. retainAll()
         System.out.println("Keeps only the common elements between two collections and removes the remaining elements.");
         hs.retainAll(hs2);
-        
+        System.out.println(hs);
         //10. iterator()
         System.out.println("Returns an iterator to traverse the elements present in the HashSet.");
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        
         Iterator<Integer> it = hs.iterator();
         
         while (it.hasNext()){
@@ -197,5 +201,3 @@ class Main{
         
     }
 }
-
-
