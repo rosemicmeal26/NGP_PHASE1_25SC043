@@ -123,5 +123,79 @@ class Main {
         System.out.println(sc);
     }
 }
+4.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        // 1. add()
+        System.out.println("Adds an element to the HashSet. Duplicate elements are not allowed.");
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        System.out.println(hs);
+        
+        // 2. remove()
+        System.out.println("Removes the specified element from the HashSet.");
+        hs.remove(10);
+        
+        System.out.println(hs);
+        // 3. contains()
+        System.out.println("Checks whether the specified element is present in the HashSet. Returns true or false.");
+        System.out.println(hs.contains(20));
+        
+        //4. size()
+        System.out.println("Returns the total number of elements present in the HashSet.");
+        System.out.println(hs.size());
+        
+        //5. isEmpty()
+        System.out.println("Checks whether the HashSet is empty. Returns true if empty, otherwise false.");
+        System.out.println(hs.isEmpty());
+        
+        //6. clear()
+        System.out.println("Remove all elements from the set");
+        hs.clear();
+        System.out.println(hs);
+        
+        //7. addAll()
+        System.out.println("Adds all elements from another collection into the HashSet. Duplicate elements are ignored.");
+        HashSet<Integer> hs1 = new HashSet();
+        hs1.add(10);
+        hs1.add(20);
+        hs1.add(30);
+        
+        hs.add(20);
+        hs.add(30);
+        
+        hs.addAll(hs1);
+        System.out.println(hs);
+        
+        //8. removeAll() 
+        System.out.println("Removes all elements that are common between two collections from the HashSet.");
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        
+        HashSet<Integer> hs2 = new HashSet<>();
+        hs2.add(20);
+        hs2.add(30);
+        
+        hs.removeAll(hs2);
+        System.out.println(hs);
+        
+        //9. retainAll()
+        System.out.println("Keeps only the common elements between two collections and removes the remaining elements.");
+        hs.retainAll(hs2);
+        
+        //10. iterator()
+        System.out.println("Returns an iterator to traverse the elements present in the HashSet.");
+        Iterator<Integer> it = hs.iterator();
+        
+        while (it.hasNext()){
+            System.out.println(it.next());
+        }
+        
+    }
+}
 
 
