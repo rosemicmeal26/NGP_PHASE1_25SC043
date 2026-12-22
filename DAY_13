@@ -87,3 +87,41 @@ hs.add(20);
 hs.add(30);
 
 Iterator<Integer> it = hs.iterator();
+1.TREE SET.
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+         TreeSet sc=new TreeSet();
+        sc.add(10);
+        sc.add(20);
+        sc.add(15);
+        sc.add(80);
+        System.out.println(sc);
+    }
+}
+2.LINKED HASHSET.
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+         LinkedHashSet sc=new LinkedHshSet();
+        sc.add(10);
+        sc.add(20);
+        sc.add(15);
+        sc.add(80);
+        System.out.println(sc);
+    }
+}
+3.HASH SET.
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+         HashSet sc=new HashSet();
+        sc.add(10);
+        sc.add(20);
+        sc.add(15);
+        sc.add(80);
+        System.out.println(sc);
+    }
+}
+
+
