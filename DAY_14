@@ -1,15 +1,85 @@
+1. PRINTING N NUMBERS
 import java.util.*;
-class Main {
-static void display(int n)
-    {
+public class Main
+{
+    static void display(int n){
         if(n>0){
             System.out.print(n+" ");
-              display(n-1);
-            
+            display(n-1);
         }
     }
-    public static void main(String[] args) {
-        int n=3;
+public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n=sc.nextInt();
         display(n);
-    }
 }
+}
+
+2.SUM OF N NUMBERS RECURSION
+import java.util.*;
+public class Main
+{
+    static int sum(int n){
+        if(n==0){
+            return 0;
+        }
+        return n+sum(n-1);
+    }
+public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n=sc.nextInt();
+        int s = sum(n);
+        System.out.println("Sum of n numbers: "+s);
+}
+}
+
+3.FACTORIAL USING RECURSION
+import java.util.*;
+public class Main
+{
+    static int fact(int n){
+        if(n<=1)
+            return 1;
+        return n*fact(n-1);
+    }
+public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n=sc.nextInt();
+        int s = fact(n);
+        System.out.println("Factorial of n : "+s);
+}
+}
+
+4.FIBBNOCCI SRIES
+import java.util.*;
+public class Main
+{
+    static int fib(int n){
+        if(n==0||n==1)
+        return n;
+        return fib(n-1)+fib(n-2);
+    }
+public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<=n;i++)
+        System.out.print(fib(i)+" ");
+}
+}
+
+5.SUM OF DIGITS USING RECURSION
+import java.util.*;
+public class Main
+{
+    static int m(int n){
+        if(n==0){
+            return 1;
+        }
+        return (n%10)*m(n/10);
+    }
+public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n=sc.nextInt();
+        System.out.println(m(n));
+}
+}              
