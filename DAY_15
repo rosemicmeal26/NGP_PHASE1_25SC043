@@ -88,7 +88,7 @@ int y=mc(arr,0,0,0);
 System.out.println(y);
 }
     }
-5.
+5.REVERSE A STRING.
 import java.util.*;
 public class Main
 {
