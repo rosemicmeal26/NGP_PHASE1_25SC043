@@ -87,4 +87,4 @@ arr[i]=sc.nextInt();
 int y=mc(arr,0,0,0);
 System.out.println(y);
 }
-
+    }
