@@ -16,3 +16,24 @@ class Main {
         System.out.println(sum(arr,n-1));
     }
 }
+2.MAX OF THE ARRAY.
+import java.util.*;
+class Main {
+    static int sum(int arr[],int x,int n){
+        if(n<0){
+        System.out.println(x);
+        return 0;}
+        if(arr[n]>x)
+         x=arr[n];
+        return sum(arr,x,n-1);
+            
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+       sum(arr,arr[n-1],n-1);
+    }
+}
