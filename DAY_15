@@ -1,4 +1,4 @@
-1.
+1.SUM OF THE ELEMENTS IN ARRAY.
 import java.util.*;
 class Main {
     static int sum(int arr[],int n){
