@@ -88,3 +88,22 @@ int y=mc(arr,0,0,0);
 System.out.println(y);
 }
     }
+5.
+import java.util.*;
+public class Main
+{
+    static String mc(char arr[],int n,String rev){
+        if(n<0)
+        return rev;
+        rev=rev+arr[n];
+        return mc(arr,n-1,rev);
+    }
+public static void main(String[] args) {
+Scanner sc = new Scanner (System.in);
+String s = sc.nextLine();
+char ss [] = s.toCharArray();
+int n=ss.length;
+s = mc(ss,n-1,"");
+System.out.print(s);
+}
+}
