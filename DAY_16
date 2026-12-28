@@ -48,3 +48,56 @@ class Main{
        m.display();
    }
 }
+2.
+import java.util.Scanner;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data =d;
+        this.next =null;
+    }
+}
+class Main{
+    Node head,tail;
+   void insert(int d){
+       Node n = new Node(d);
+       if(head == null){
+           head = n;
+           tail =n;
+       }
+       else{
+           tail.next =n;
+           tail = n;
+       }
+   }
+   void sum(){
+       
+       if (head == null){
+           System.out.println("Linked List is Empty");
+           return;
+       }
+       else{
+           int sum=0;
+           Node tail = head;
+           while (tail != null){
+               sum=sum+tail.data;
+              tail = tail.next;
+               
+           }
+           System.out.print(sum);
+       }
+   }
+   public static void main(String[] args){
+       Scanner obj = new Scanner(System.in);
+       int d = obj.nextInt();
+       Main m = new Main();
+       while(d!=-1){
+           m.insert(d);
+           d=obj.nextInt();
+       }
+       m.sum();
+   }
+}
