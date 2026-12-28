@@ -209,3 +209,118 @@ class Main{
        m.sum();
    }
 }
+5.MAXMIMUM VALUE:
+ import java.util.Scanner;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data =d;
+        this.next =null;
+    }
+}
+class Main{
+    Node head,tail;
+   void insert(int d){
+       Node n = new Node(d);
+       if(head == null){
+           head = n;
+           tail =n;
+       }
+       else{
+           tail.next =n;
+           tail = n;
+       }
+   }
+   void sum(){
+       int max = Integer.MIN_VALUE;
+       if (head == null){
+           System.out.println("Linked List is Empty");
+           return;
+       }
+       else{
+           
+           Node tail = head;
+           while (tail != null){
+              if((tail.data)>max)
+             max = tail.data;
+              tail = tail.next;
+               
+           }
+           System.out.print("MAXIMUM VALUE:"+max);
+       }
+   }
+   public static void main(String[] args){
+       Scanner obj = new Scanner(System.in);
+       int d = obj.nextInt();
+       Main m = new Main();
+       while(d!=-1){
+           m.insert(d);
+           d=obj.nextInt();
+       }
+       m.sum();
+   }
+}
+OUTPUT:
+3 4 5 6 9 2 -1
+MAXIMUM VALUE:9
+
+6.MINIMUM VALUE:
+ import java.util.Scanner;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data =d;
+        this.next =null;
+    }
+}
+class Main{
+    Node head,tail;
+   void insert(int d){
+       Node n = new Node(d);
+       if(head == null){
+           head = n;
+           tail =n;
+       }
+       else{
+           tail.next =n;
+           tail = n;
+       }
+   }
+   void sum(){
+       int min = Integer.MAX_VALUE;
+       if (head == null){
+           System.out.println("Linked List is Empty");
+           return;
+       }
+       else{
+           
+           Node tail = head;
+           while (tail != null){
+              if((tail.data)<min)
+              min = tail.data;
+              tail = tail.next;
+               
+           }
+           System.out.print("MINIMUM VALUE:"+min);
+       }
+   }
+   public static void main(String[] args){
+       Scanner obj = new Scanner(System.in);
+       int d = obj.nextInt();
+       Main m = new Main();
+       while(d!=-1){
+           m.insert(d);
+           d=obj.nextInt();
+       }
+       m.sum();
+   }
+}
+OUTPUT:
+ 3 4 5 66 2 0 -1
+MINIMUM VALUE:0
