@@ -1,0 +1,468 @@
+1.STACK IMPLEMENTATION USING ARRAY:
+
+import java.util.*;
+class Stack
+{
+    int n;
+    int arr[];
+    int top;
+    Stack(int size)
+    {
+        this.n = size;
+        arr = new int[size];
+        this.top = -1;
+    }
+    void push(int d)
+    {
+        if(top == n-1)
+        {
+            System.out.println("OVERFLOW");
+            return;
+        }
+        arr[++top] = d;
+        System.out.println(arr[top]+" ");
+    }
+    void pop()
+    {
+        if(top == -1)
+        {
+            System.out.println("UNDERFLOW");
+            return;
+        }
+        System.out.println(arr[top--]+" ");
+    }
+    void peek()
+    {
+        if(top == -1)
+        {
+            System.out.println("STACK UNDERFLOW");
+            return;
+        }
+        System.out.println(arr[top]+" ");
+    }
+    void display()
+    {
+        if(top == -1)
+        {
+            System.out.println("STACK UNDERFLOW");
+            return;
+        }
+        for(int i = top; i>=0; i--)
+        System.out.print(arr[i]+" ");
+        System.out.println();
+    }
+}
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        Stack ob = new Stack(n);
+        while(true)
+        {
+            System.out.println("1. PUSH");
+            System.out.println("2. POP");
+            System.out.println("3. PEEK");
+            System.out.println("4. DISPLAY");
+            System.out.println("5. EXIT");
+            System.out.println("Enter your choice");
+            int c = x.nextInt();
+            switch(c)
+            {
+                case 1:
+                    System.out.println("enter no");
+                    int p = x.nextInt();
+                    ob.push(p);
+                    break;
+                case 2:
+                    ob.pop();
+                    break;
+                case 3:
+                    ob.peek();
+                    break;
+                case 4:
+                    ob.display();
+                    break;
+                case 5:
+                    return;
+                default:
+                    System.out.println("INVALID CHOICE");            
+                    break;
+            }
+        }
+    }
+}
+OUTPUT:
+3
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+1
+enter no
+3
+3 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+4
+3 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+4
+3 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+4
+3 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+5
+==========================================================================================================================================================================================================
+
+2.STACK IMPLEMENTATION USING LINKED LIST:
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Stack{
+    private Node top;
+    Stack(){
+        this.top=null;
+    }
+    void push (int d){
+        Node n = new Node(d);
+        n.next=top;
+        top=n;
+        System.out.println(top.data);
+    }
+    void pop(){
+        if(top==null){
+            System.out.print("stack underflow");
+            return;
+        }
+        System.out.println(top.data+" ");
+        top=top.next;
+    }
+    void peek(){
+        if(top==null){
+            System.out.println("stack underflow");
+            return;
+        }
+        System.out.println(top.data+" ");
+    }
+    void display(){
+        if(top==null){
+            System.out.print("stack underflow");
+            return;
+        }
+        Node temp=top;
+        while(temp !=null){
+            System.out.print(temp.data+" ");
+            temp=temp.next;
+        }
+        System.out.println();
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc= new Scanner(System.in);
+		Stack ob = new Stack();
+		while(true)
+        {
+            System.out.println("1. PUSH");
+            System.out.println("2. POP");
+            System.out.println("3. PEEK");
+            System.out.println("4. DISPLAY");
+            System.out.println("5. EXIT");
+            System.out.println("Enter your choice");
+            int c = sc.nextInt();
+            switch(c)
+            {
+                case 1:
+                    System.out.println("enter element to add:");
+                    int p = sc.nextInt();
+                    ob.push(p);
+                    break;
+                case 2:
+                    ob.pop();
+                    break;
+                case 3:
+                    ob.peek();
+                    break;
+                case 4:
+                    ob.display();
+                    break;
+                case 5:
+                    return;
+                default:
+                    System.out.println("INVALID CHOICE");            
+                    break;
+            }
+        }
+	}
+}
+
+OUTPUT:
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+1
+enter element to add:
+44
+44
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+1
+enter element to add:
+11
+11
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+1
+enter element to add:
+1111
+1111
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+3
+1111 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+3
+1111 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+4
+1111 11 44 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+5
+========================================================================================================================================================================================
+
+3.VALID PARANTHESIS
+
+import java.util.*;
+class Main
+{
+    static char arr[];
+    static int top = -1;
+    static void push(char c)
+    {
+        arr[++top] = c;
+    }
+    static void pop()
+    {
+        top--;
+    }
+    static boolean isEmpty()
+    {
+        if(top == -1)
+        return true;
+        else
+        return false;
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        String s = x.nextLine();
+        int l = s.length();
+        arr = new char[l];
+        for(int i = 0; i<l; i++)
+        {
+            char c = s.charAt(i);
+            if(c == '(' || c == '{' || c == '[')
+                
+                push(c);
+            else if(c == ')' || c == '}' || c == ']')
+            {
+                if(isEmpty())
+                {
+                    System.out.println("Invalid paranthesis");
+                    return;
+                }
+                char a = arr[top];
+                if((c == ')' && a == '(') ||
+                   (c == '}' && a == '{') ||
+                   (c == ']' && a == '['))
+                {
+                    pop();
+                }
+                else
+                {
+                    System.out.println("Invalid paranthesis");
+                    return;
+                }
+            }
+        }
+        if(isEmpty())
+        System.out.println("Valid parenthesis");
+        else
+        System.out.println("Invalid paranthesis");
+    }
+}
+
+OUTPUT:
+{}{{{}{
+Invalid paranthesis
+
+{}()[]
+Valid parenthesis
+
+==========================================================================================================================================================================================================
+
+4. QUEUE USING ARRAY
+import java.util.*;
+class Queue
+{
+    int n;
+    int arr[];
+    int front,rear;
+    Queue(int size)
+    {
+        this.n = size;
+        arr = new int[size];
+        this.rear= -1;
+        this.front= 0;
+    }
+    void enqueue(int d)
+    {
+        if(rear == n-1)
+        {
+            System.out.println("queue is full");
+            return;
+        }
+        arr[++rear] = d;
+        System.out.println(d);
+    }
+    void dequeue()
+    {
+        if(front>rear || rear==-1)
+        {
+            System.out.println("queue is empty");
+            return;
+        }
+        System.out.println(arr[front++]+" ");
+    }
+    void display()
+    {
+        if(front>rear||rear==-1)
+        {
+            System.out.println("queue is empty");
+            return;
+        }
+        for(int i = front; i<=rear; i++)
+        System.out.print(arr[i]+" ");
+        System.out.println();
+    }
+}
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        System.out.println("enter size:");
+        int n = x.nextInt();
+        Queue ob = new Queue(n);
+        while(true)
+        {
+            System.out.print("1. ENQUEUE  ");
+            System.out.print("2. DEQUEUE  ");
+            System.out.print("3. DISPLAY  ");
+            System.out.println("4. EXIT   ");
+            System.out.print("Enter your choice");
+            int c = x.nextInt();
+            switch(c)
+            {
+                case 1:
+                    System.out.println("enter element:");
+                    int p = x.nextInt();
+                    ob.enqueue(p);
+                    break;
+                case 2:
+                    ob.dequeue();
+                    break;
+                case 3:
+                    ob.display();
+                    break;
+                case 4:
+                    return;
+                default:
+                    System.out.println("INVALID CHOICE");            
+                    break;
+            }
+        }
+    }
+}
+
+OUTPUT:
+enter size:
+3
+1. ENQUEUE  2. DEQUEUE  3. DISPLAY  4. EXIT   
+Enter your choice1
+enter element:
+11
+11
+1. ENQUEUE  2. DEQUEUE  3. DISPLAY  4. EXIT   
+Enter your choice1
+enter element:
+12
+12
+1. ENQUEUE  2. DEQUEUE  3. DISPLAY  4. EXIT   
+Enter your choice3
+11 12 
+1. ENQUEUE  2. DEQUEUE  3. DISPLAY  4. EXIT   
+Enter your choice4
+
+==========================================================================================================================================================================================================
+
+5.QUEUE USING LINKED LIST:
